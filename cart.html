@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Корзина — Melodika</title>
+<meta name="description" content="Корзина Melodika: проверьте состав заказа, выберите доставку и перейдите к оплате.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playball&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap header__bar">
+    <a class="header__logo" href="index.html" aria-label="Melodika — на главную">
+      <svg viewBox="0 0 320 96" width="167" height="50" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="48" cy="48" r="38"/><circle cx="48" cy="48" r="30" opacity=".55"/>
+          <circle cx="48" cy="48" r="22" opacity=".35"/>
+        </g>
+        <circle cx="48" cy="48" r="12" fill="#F0A93D"/>
+        <circle cx="48" cy="48" r="3" fill="currentColor"/>
+        <path d="M96 14 L74 40" stroke="#F0A93D" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="97" cy="13" r="4" fill="#F0A93D"/>
+        <text x="118" y="64" font-family="Playball, cursive" font-size="46" fill="currentColor">Melodika</text>
+      </svg>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="vinyl.html">Винил</a>
+      <a href="instruments.html">Инструменты</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="cart-btn" href="cart.html">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 8H6"/>
+          <circle cx="9.5" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/>
+        </svg>
+        <span>Корзина</span>
+        <span class="cart-btn__count" data-cart-count>0</span>
+      </a>
+      <button class="burger" type="button" data-burger aria-expanded="false" aria-label="Меню">
+        <svg width="18" height="12" viewBox="0 0 18 12" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M0 1h18M0 6h18M0 11h18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="wrap">
+      <nav class="pagehead__crumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> → Корзина
+      </nav>
+      <h1 class="pagehead__title">Ваш <span class="script">заказ</span></h1>
+    </div>
+  </section>
+
+  <div class="wrap cart-layout">
+    <section>
+      <div class="steps">
+        <span class="step is-active">1. Корзина</span>
+        <span class="step">2. Доставка</span>
+        <span class="step">3. Оплата</span>
+        <span class="step">4. Подтверждение</span>
+      </div>
+      <div id="rows"></div>
+    </section>
+
+    <aside class="summary">
+      <h3>Итого</h3>
+      <div class="summary__line"><span>Товары</span><span id="sumGoods">0 ₽</span></div>
+      <div class="summary__line"><span>Доставка</span><span id="sumShip">рассчитаем на шаге 2</span></div>
+      <div class="summary__total"><span>К оплате</span><b id="sumTotal">0 ₽</b></div>
+      <a class="btn btn--amber btn--block" href="#" id="checkout">Перейти к доставке</a>
+      <p class="subscribe__note" style="margin-top:16px">
+        Оплата картой на следующем шаге. Онлайн-эквайринг подключается после выбора провайдера.
+      </p>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="footer__logo" href="index.html" aria-label="Melodika">
+          <svg viewBox="0 0 320 96" width="180" height="54" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="48" cy="48" r="38"/><circle cx="48" cy="48" r="30" opacity=".55"/>
+              <circle cx="48" cy="48" r="22" opacity=".35"/>
+            </g>
+            <circle cx="48" cy="48" r="12" fill="#F0A93D"/>
+            <circle cx="48" cy="48" r="3" fill="currentColor"/>
+            <path d="M96 14 L74 40" stroke="#F0A93D" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="97" cy="13" r="4" fill="#F0A93D"/>
+            <text x="118" y="64" font-family="Playball, cursive" font-size="46" fill="currentColor">Melodika</text>
+          </svg>
+        </a>
+        <p class="footer__about">Магазин виниловых пластинок и музыкальных инструментов. Шоурум и пункт самовывоза — по адресу в разделе «Контакты».</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>КАТАЛОГ</h4>
+        <ul>
+          <li><a href="vinyl.html">Виниловые пластинки</a></li>
+          <li><a href="instruments.html">Музыкальные инструменты</a></li>
+          <li><a href="instruments.html?type=accessories">Аксессуары</a></li>
+          <li><a href="instruments.html?type=dj">DJ-оборудование</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>ПОКУПАТЕЛЮ</h4>
+        <ul>
+          <li><a href="about.html">О магазине</a></li>
+          <li><a href="contacts.html">Доставка и оплата</a></li>
+          <li><a href="contacts.html">Возврат и обмен</a></li>
+          <li><a href="cart.html">Корзина</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>КОНТАКТЫ</h4>
+        <ul>
+          <li><a href="tel:+74951234567">+7 495 123-45-67</a></li>
+          <li><a href="mailto:hello@melodika.ru">hello@melodika.ru</a></li>
+          <li><a href="contacts.html">Телеграм и WhatsApp</a></li>
+          <li><a href="contacts.html">Адрес шоурума</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 Melodika</span>
+      <span>Политика конфиденциальности · Публичная оферта</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const rows = document.getElementById('rows');
+
+  const draw = () => {
+    const cart = M.readCart();
+    const ids = Object.keys(cart).filter(id => M.byId(id));
+
+    if (!ids.length) {
+      rows.innerHTML = `<p class="empty">В корзине пока пусто.<br>
+        <a class="btn btn--amber" style="margin-top:20px" href="vinyl.html">Перейти в каталог</a></p>`;
+    } else {
+      rows.innerHTML = ids.map(id => {
+        const p = M.byId(id), qty = cart[id];
+        const top = p.kind === 'vinyl' ? `${p.artist} · ${p.year}` : p.brand;
+        return `<div class="cart-row">
+          <a class="cart-row__media" href="product.html?id=${p.id}">${M.cover(p)}</a>
+          <div>
+            <div class="cart-row__title"><a href="product.html?id=${p.id}">${p.title}</a></div>
+            <div class="cart-row__sub">${top} · ${M.money(p.price)} за шт.</div>
+          </div>
+          <div class="qty">
+            <button type="button" data-qty="${p.id}" data-delta="-1" aria-label="Убрать одну штуку">−</button>
+            <span>${qty}</span>
+            <button type="button" data-qty="${p.id}" data-delta="1" aria-label="Добавить одну штуку">+</button>
+          </div>
+          <div class="cart-row__sum">${M.money(p.price * qty)}</div>
+          <button class="cart-row__del" type="button" data-del="${p.id}" aria-label="Удалить из корзины">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M4 6h16M9 6V4h6v2M7 6l1 14h8l1-14"/>
+            </svg>
+          </button>
+        </div>`;
+      }).join('');
+    }
+
+    const total = M.cartTotal();
+    document.getElementById('sumGoods').textContent = M.money(total);
+    document.getElementById('sumTotal').textContent = M.money(total);
+    document.getElementById('checkout').classList.toggle('btn--block', true);
+  };
+
+  rows.addEventListener('click', e => {
+    const q = e.target.closest('[data-qty]');
+    if (q) {
+      const cur = M.readCart()[q.dataset.qty] || 0;
+      M.setQty(q.dataset.qty, cur + Number(q.dataset.delta));
+    }
+    const d = e.target.closest('[data-del]');
+    if (d) M.setQty(d.dataset.del, 0);
+  });
+
+  document.addEventListener('cart:change', draw);
+  draw();
+});
+</script>
+</body>
+</html>

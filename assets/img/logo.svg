@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96" role="img" aria-label="Melodika">
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="48" cy="48" r="38"/>
+    <circle cx="48" cy="48" r="30" opacity=".55"/>
+    <circle cx="48" cy="48" r="22" opacity=".35"/>
+  </g>
+  <circle cx="48" cy="48" r="12" fill="#F0A93D"/>
+  <circle cx="48" cy="48" r="3" fill="currentColor"/>
+  <path d="M96 14 L74 40" stroke="#F0A93D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="97" cy="13" r="4" fill="#F0A93D"/>
+  <text x="118" y="64" font-family="Playball, Pacifico, cursive" font-size="46" fill="currentColor">Melodika</text>
+</svg>

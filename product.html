@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Товар — Melodika</title>
+<meta name="description" content="Карточка товара Melodika: описание, характеристики, состояние и наличие.">
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playball&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap header__bar">
+    <a class="header__logo" href="index.html" aria-label="Melodika — на главную">
+      <svg viewBox="0 0 320 96" width="167" height="50" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="48" cy="48" r="38"/><circle cx="48" cy="48" r="30" opacity=".55"/>
+          <circle cx="48" cy="48" r="22" opacity=".35"/>
+        </g>
+        <circle cx="48" cy="48" r="12" fill="#F0A93D"/>
+        <circle cx="48" cy="48" r="3" fill="currentColor"/>
+        <path d="M96 14 L74 40" stroke="#F0A93D" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="97" cy="13" r="4" fill="#F0A93D"/>
+        <text x="118" y="64" font-family="Playball, cursive" font-size="46" fill="currentColor">Melodika</text>
+      </svg>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="vinyl.html">Винил</a>
+      <a href="instruments.html">Инструменты</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="cart-btn" href="cart.html">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 8H6"/>
+          <circle cx="9.5" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/>
+        </svg>
+        <span>Корзина</span>
+        <span class="cart-btn__count" data-cart-count>0</span>
+      </a>
+      <button class="burger" type="button" data-burger aria-expanded="false" aria-label="Меню">
+        <svg width="18" height="12" viewBox="0 0 18 12" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M0 1h18M0 6h18M0 11h18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="product-root"></main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="footer__logo" href="index.html" aria-label="Melodika">
+          <svg viewBox="0 0 320 96" width="180" height="54" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="48" cy="48" r="38"/><circle cx="48" cy="48" r="30" opacity=".55"/>
+              <circle cx="48" cy="48" r="22" opacity=".35"/>
+            </g>
+            <circle cx="48" cy="48" r="12" fill="#F0A93D"/>
+            <circle cx="48" cy="48" r="3" fill="currentColor"/>
+            <path d="M96 14 L74 40" stroke="#F0A93D" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="97" cy="13" r="4" fill="#F0A93D"/>
+            <text x="118" y="64" font-family="Playball, cursive" font-size="46" fill="currentColor">Melodika</text>
+          </svg>
+        </a>
+        <p class="footer__about">Магазин виниловых пластинок и музыкальных инструментов. Шоурум и пункт самовывоза — по адресу в разделе «Контакты».</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>КАТАЛОГ</h4>
+        <ul>
+          <li><a href="vinyl.html">Виниловые пластинки</a></li>
+          <li><a href="instruments.html">Музыкальные инструменты</a></li>
+          <li><a href="instruments.html?type=accessories">Аксессуары</a></li>
+          <li><a href="instruments.html?type=dj">DJ-оборудование</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>ПОКУПАТЕЛЮ</h4>
+        <ul>
+          <li><a href="about.html">О магазине</a></li>
+          <li><a href="contacts.html">Доставка и оплата</a></li>
+          <li><a href="contacts.html">Возврат и обмен</a></li>
+          <li><a href="cart.html">Корзина</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>КОНТАКТЫ</h4>
+        <ul>
+          <li><a href="tel:+74951234567">+7 495 123-45-67</a></li>
+          <li><a href="mailto:hello@melodika.ru">hello@melodika.ru</a></li>
+          <li><a href="contacts.html">Телеграм и WhatsApp</a></li>
+          <li><a href="contacts.html">Адрес шоурума</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 Melodika</span>
+      <span>Политика конфиденциальности · Публичная оферта</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const root = document.getElementById('product-root');
+  const id = new URLSearchParams(location.search).get('id');
+  const p = M.byId(id);
+
+  if (!p) {
+    root.innerHTML = `<section class="pagehead"><div class="wrap">
+      <h1 class="pagehead__title">Товар не найден</h1>
+      <p class="pagehead__text">Возможно, позиция уже продана или ссылка устарела.</p>
+      <p style="margin-top:28px"><a class="btn btn--amber" href="vinyl.html">Вернуться в каталог</a></p>
+    </div></section>`;
+    return;
+  }
+
+  const isVinyl = p.kind === 'vinyl';
+  const catalogUrl = isVinyl ? 'vinyl.html' : 'instruments.html';
+  const catalogName = isVinyl ? 'Винил' : 'Инструменты';
+  const out = p.stock === 0;
+
+  document.title = `${isVinyl ? p.artist + ' — ' : p.brand + ' '}${p.title} — Melodika`;
+
+  const specs = isVinyl
+    ? [['Исполнитель', p.artist], ['Год издания', p.year],
+       ['Жанр', window.MELODIKA_GENRES[p.genre]], ['Лейбл', p.label],
+       ['Состояние', p.condition === 'new' ? 'Новая, запечатана' : 'Б/у, проверена на проигрывание'],
+       ['Формат', 'LP, 12"']]
+    : [['Бренд', p.brand], ['Категория', window.MELODIKA_TYPES[p.type]],
+       ['Состояние', p.condition === 'new' ? 'Новый' : 'Б/у'], ...(p.specs || [])];
+
+  const similar = M.products
+    .filter(x => x.kind === p.kind && x.id !== p.id &&
+      (isVinyl ? x.genre === p.genre : x.type === p.type))
+    .slice(0, 4);
+  const fallback = M.products.filter(x => x.kind === p.kind && x.id !== p.id).slice(0, 4);
+  const related = similar.length ? similar : fallback;
+
+  root.innerHTML = `
+    <section class="pagehead">
+      <div class="wrap">
+        <nav class="pagehead__crumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a> → <a href="${catalogUrl}">${catalogName}</a> → ${p.title}
+        </nav>
+      </div>
+    </section>
+
+    <div class="wrap product">
+      <div class="product__media">${M.cover(p)}</div>
+
+      <div>
+        <div class="product__eyebrow">${isVinyl ? `${p.artist} · ${p.label} · ${p.year}` : `${p.brand} · ${window.MELODIKA_TYPES[p.type]}`}</div>
+        <h1 class="product__title">${p.title}</h1>
+
+        <div class="product__price">
+          <b>${M.money(p.price)}</b>
+          <span class="card__stock${out ? ' card__stock--out' : ''}">
+            ${out ? 'Нет в наличии — привезём под заказ' : `В наличии: ${p.stock} шт.`}
+          </span>
+        </div>
+
+        <p class="product__desc">${p.desc}</p>
+
+        <div class="product__actions">
+          <button class="btn btn--amber" type="button" data-add="${p.id}" ${out ? 'disabled' : ''}>
+            ${out ? 'Сообщить о поступлении' : 'В корзину'}
+          </button>
+          <a class="btn btn--ghost" href="cart.html">Купить в один клик</a>
+        </div>
+
+        <table class="specs">
+          <caption class="filter__title" style="text-align:left">Характеристики</caption>
+          <tbody>
+            ${specs.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <div class="section__index">Похожие товары</div>
+            <h2 class="section__title">Из той же <span class="script">полки</span></h2>
+          </div>
+          <a class="section__link" href="${catalogUrl}">Весь каталог</a>
+        </div>
+        <div class="grid-products" id="related"></div>
+      </div>
+    </section>`;
+
+  document.getElementById('related').innerHTML = related.map(M.card).join('');
+  M.observe(root);
+
+  const ld = document.createElement('script');
+  ld.type = 'application/ld+json';
+  ld.textContent = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: `${isVinyl ? p.artist + ' — ' : p.brand + ' '}${p.title}`,
+    description: p.desc,
+    brand: isVinyl ? p.label : p.brand,
+    itemCondition: p.condition === 'new'
+      ? 'https://schema.org/NewCondition' : 'https://schema.org/UsedCondition',
+    offers: {
+      '@type': 'Offer',
+      price: p.price,
+      priceCurrency: 'RUB',
+      availability: out ? 'https://schema.org/PreOrder' : 'https://schema.org/InStock'
+    }
+  });
+  document.head.appendChild(ld);
+});
+</script>
+</body>
+</html>

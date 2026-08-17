@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "melodika",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8461", "--directory", "/Users/sensible/melodika-site"],
+      "port": 8461
+    }
+  ]
+}
