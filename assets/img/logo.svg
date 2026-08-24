@@ -4,9 +4,9 @@
     <circle cx="48" cy="48" r="30" opacity=".55"/>
     <circle cx="48" cy="48" r="22" opacity=".35"/>
   </g>
-  <circle cx="48" cy="48" r="12" fill="#F0A93D"/>
+  <circle cx="48" cy="48" r="12" fill="#FF6A00"/>
   <circle cx="48" cy="48" r="3" fill="currentColor"/>
-  <path d="M96 14 L74 40" stroke="#F0A93D" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="97" cy="13" r="4" fill="#F0A93D"/>
-  <text x="118" y="64" font-family="Playball, Pacifico, cursive" font-size="46" fill="currentColor">Melodika</text>
+  <path d="M96 14 L74 40" stroke="#FF6A00" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="97" cy="13" r="4" fill="#FF6A00"/>
+  <text x="118" y="64" font-family="Unbounded, sans-serif" font-weight="600" font-size="34" letter-spacing="-1" fill="currentColor">Melodika</text>
 </svg>
